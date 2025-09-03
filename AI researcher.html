@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World of the AI Researcher: An Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F0F4F8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 380px;
+            }
+        }
+        .stat-card {
+            background-color: #004AAD;
+            color: white;
+        }
+        .flow-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            flex: 1;
+            padding: 1rem;
+        }
+        .flow-arrow {
+            font-size: 2.5rem;
+            line-height: 1;
+            color: #C9DFFF;
+            align-self: center;
+            margin: 0 1rem;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#004AAD] mb-2">The AI Researcher</h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">An infographic exploring the mind, mission, and path of the architects behind intelligent systems.</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <section class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#004AAD] mb-4 text-center">The Core Mission: What Do AI Researchers Do?</h2>
+                <p class="text-center text-gray-600 mb-6 max-w-4xl mx-auto">AI research is a cyclical process of discovery, creation, and collaboration. Researchers identify complex problems, develop innovative algorithms, validate their work with peers, and share their findings, continuously pushing the boundaries of technology.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center bg-gray-50 rounded-lg p-4">
+                    <div class="flow-step">
+                        <div class="text-4xl mb-2">🔬</div>
+                        <h3 class="font-bold text-lg">Research</h3>
+                        <p class="text-sm text-gray-600">Investigate theories and explore new methodologies.</p>
+                    </div>
+                    <div class="flow-arrow hidden md:block">&rarr;</div>
+                    <div class="flow-step">
+                        <div class="text-4xl mb-2">💻</div>
+                        <h3 class="font-bold text-lg">Develop</h3>
+                        <p class="text-sm text-gray-600">Design algorithms, write code, and build prototypes.</p>
+                    </div>
+                    <div class="flow-arrow hidden md:block">&rarr;</div>
+                    <div class="flow-step">
+                        <div class="text-4xl mb-2">🤝</div>
+                        <h3 class="font-bold text-lg">Collaborate</h3>
+                        <p class="text-sm text-gray-600">Work with engineers, scientists, and the AI community.</p>
+                    </div>
+                    <div class="flow-arrow hidden md:block">&rarr;</div>
+                    <div class="flow-step">
+                        <div class="text-4xl mb-2">📰</div>
+                        <h3 class="font-bold text-lg">Publish</h3>
+                        <p class="text-sm text-gray-600">Share findings in journals and at conferences.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#004AAD] mb-2">The Educational Foundation</h2>
+                <p class="text-gray-600 mb-4">A strong, multidisciplinary background is crucial. While Computer Science is the most common path, fields rich in logic, data, and analytical rigor provide the necessary groundwork for a career in AI research.</p>
+                <div class="chart-container">
+                    <canvas id="majorsChart"></canvas>
+                </div>
+            </section>
+            
+            <section class="bg-white rounded-lg shadow-lg p-6 flex flex-col justify-center items-center text-center">
+                 <h2 class="text-2xl font-bold text-[#004AAD] mb-2">Advanced Degrees Are Key</h2>
+                 <p class="text-gray-600 mb-4">While a bachelor's degree opens the door, the depth required for true research roles often necessitates further specialization. A significant majority of senior AI researchers hold a Master's or Doctoral degree.</p>
+                 <div class="chart-container" style="max-width: 320px; height: 280px;">
+                    <canvas id="degreeChart"></canvas>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#004AAD] mb-2">The Researcher's Toolkit</h2>
+                <p class="text-gray-600 mb-4">Success in AI requires a balanced portfolio of technical prowess and collaborative skills. Mastery of programming and theory must be paired with strong communication and critical thinking to translate ideas into impact.</p>
+                <div class="chart-container">
+                    <canvas id="skillsChart"></canvas>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#004AAD] mb-2">Top Employers of AI Talent</h2>
+                <p class="text-gray-600 mb-4">AI researchers are in high demand across the tech landscape, from industry giants with vast resources to agile startups pioneering new niches. Academia remains a vital hub for fundamental, long-term research.</p>
+                 <div class="chart-container">
+                    <canvas id="employerChart"></canvas>
+                </div>
+            </section>
+
+            <section class="md:col-span-2 lg:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-2xl font-bold text-[#004AAD] mb-4 text-center">A Typical Career Trajectory</h2>
+                <p class="text-center text-gray-600 mb-8 max-w-4xl mx-auto">The path of an AI researcher is one of continuous learning and increasing impact. It often begins with deep academic focus and evolves into leading complex projects, mentoring others, and setting the strategic direction for future innovation.</p>
+                <div class="relative w-full px-4">
+                    <div class="absolute left-1/2 top-0 h-full w-0.5 bg-[#89B9FF] -translate-x-1/2"></div>
+                    <div class="relative mb-8 flex justify-end">
+                        <div class="w-5/12 text-right pr-8">
+                            <h3 class="font-bold text-lg text-[#004AAD]">Foundation</h3>
+                            <p class="text-sm text-gray-600">Bachelor's & Master's Degree in a relevant field (CS, Math, Stats). Gain practical experience through internships.</p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#0062E3] border-2 border-white"></div>
+                    </div>
+                    <div class="relative mb-8 flex justify-start">
+                        <div class="w-5/12 text-left pl-8">
+                            <h3 class="font-bold text-lg text-[#004AAD]">Specialization</h3>
+                            <p class="text-sm text-gray-600">Ph.D. or deep industry experience. Publish initial research and contribute to significant projects as a Junior Researcher.</p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#0062E3] border-2 border-white"></div>
+                    </div>
+                     <div class="relative mb-8 flex justify-end">
+                        <div class="w-5/12 text-right pr-8">
+                            <h3 class="font-bold text-lg text-[#004AAD]">Leadership</h3>
+                            <p class="text-sm text-gray-600">Transition to Senior or Staff Researcher. Lead research teams, define project roadmaps, and mentor junior members.</p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#0062E3] border-2 border-white"></div>
+                    </div>
+                    <div class="relative flex justify-start">
+                        <div class="w-5/12 text-left pl-8">
+                            <h3 class="font-bold text-lg text-[#004AAD]">Visionary</h3>
+                            <p class="text-sm text-gray-600">Become a Principal Scientist or Research Director. Influence the long-term vision of a field and guide the organization's overall AI strategy.</p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#0062E3] border-2 border-white"></div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-12 text-gray-500 text-sm">
+            <p>Data synthesized from industry reports and career guides. This infographic presents a generalized view of the AI Researcher profession.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const brilliantBlues = ['#004AAD', '#0062E3', '#418FFF', '#89B9FF', '#C9DFFF'];
+            const brilliantBluesTransparent = 'rgba(0, 98, 227, 0.2)';
+
+            const wrapLabel = (label) => {
+                const maxLength = 16;
+                if (label.length <= maxLength) return label;
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).trim().length > maxLength) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                }
+                if (currentLine) lines.push(currentLine.trim());
+                return lines;
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const commonChartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#374151',
+                            font: {
+                                family: "'Inter', sans-serif"
+                            }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                     x: {
+                        ticks: { color: '#4B5563' },
+                        grid: { display: false }
+                    },
+                    y: {
+                        ticks: { color: '#4B5563' },
+                        grid: { color: '#E5E7EB' }
+                    }
+                }
+            };
+
+
+            const majorsCtx = document.getElementById('majorsChart').getContext('2d');
+            const majorsLabels = ['Computer Science', 'Computer Engineering', 'Mathematics', 'Statistics', 'Other Engineering', 'Cognitive Science'].map(wrapLabel);
+            new Chart(majorsCtx, {
+                type: 'bar',
+                data: {
+                    labels: majorsLabels,
+                    datasets: [{
+                        label: 'Prevalence in AI Field (%)',
+                        data: [45, 19, 12, 9, 8, 7],
+                        backgroundColor: brilliantBlues[1],
+                        borderColor: brilliantBlues[0],
+                        borderWidth: 1
+                    }]
+                },
+                options: { ...commonChartOptions }
+            });
+
+            const degreeCtx = document.getElementById('degreeChart').getContext('2d');
+            new Chart(degreeCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Master\'s / Ph.D.', 'Bachelor\'s Only'],
+                    datasets: [{
+                        label: 'Highest Education Level for Senior Roles',
+                        data: [85, 15],
+                        backgroundColor: [brilliantBlues[0], brilliantBlues[3]],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                         legend: {
+                            position: 'bottom',
+                             labels: {
+                                color: '#374151'
+                            }
+                         },
+                         tooltip: {
+                             callbacks: {
+                                title: tooltipTitleCallback
+                             }
+                         }
+                    }
+                }
+            });
+
+
+            const skillsCtx = document.getElementById('skillsChart').getContext('2d');
+            const skillsLabels = ['Python', 'Machine Learning', 'Mathematics', ['Problem', 'Solving'], 'Collaboration', ['Critical', 'Thinking']].map(l => Array.isArray(l) ? l : wrapLabel(l));
+            new Chart(skillsCtx, {
+                type: 'radar',
+                data: {
+                    labels: skillsLabels,
+                    datasets: [{
+                        label: 'Essential Skills Profile',
+                        data: [95, 90, 85, 90, 80, 88],
+                        fill: true,
+                        backgroundColor: brilliantBluesTransparent,
+                        borderColor: brilliantBlues[1],
+                        pointBackgroundColor: brilliantBlues[1],
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: brilliantBlues[1]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                             callbacks: {
+                                title: tooltipTitleCallback
+                             }
+                         }
+                    },
+                    scales: {
+                        r: {
+                           angleLines: { color: '#D1D5DB' },
+                           grid: { color: '#E5E7EB' },
+                           pointLabels: {
+                             font: {
+                               size: 12
+                             },
+                             color: '#374151'
+                           },
+                           ticks: {
+                             backdropColor: 'rgba(255, 255, 255, 0.75)',
+                             color: '#6B7280'
+                           }
+                        }
+                    }
+                }
+            });
+
+            const employerCtx = document.getElementById('employerChart').getContext('2d');
+            const employerLabels = ['Big Tech Companies', 'AI Startups', 'Academia/Research', 'Other Industries'].map(wrapLabel);
+            new Chart(employerCtx, {
+                type: 'pie',
+                data: {
+                    labels: employerLabels,
+                    datasets: [{
+                        label: 'Employment Sector',
+                        data: [40, 25, 20, 15],
+                        backgroundColor: [brilliantBlues[0], brilliantBlues[1], brilliantBlues[2], brilliantBlues[3]],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                         legend: {
+                            position: 'bottom',
+                             labels: {
+                                color: '#374151'
+                            }
+                         },
+                         tooltip: {
+                             callbacks: {
+                                title: tooltipTitleCallback
+                             }
+                         }
+                    }
+                }
+            });
+
+        });
+    </script>
+</body>
+</html>
